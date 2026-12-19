@@ -58,3 +58,10 @@ How they were built: [chat-portfolio](https://github.com/miguelclavel/chat-portf
 ---
 
 <sub>More in the <a href="https://github.com/miguelclavel/miguelclavel/wiki">wiki</a>: every case study, how I work with AI, and the interaction prompts. Work is shown for portfolio purposes and was produced during my employment with the companies named. Confidential material has been omitted or altered.</sub>
+
+
+## Digital Knowledge Bank
+
+[![Explore the knowledge bank](knowledge/assets/knowledge-map.svg)](knowledge/README.md)
+
+[Browse all projects and skills](knowledge/README.md) · [Start here for AI agents](knowledge/AGENT-START.md)
