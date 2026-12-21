@@ -72,8 +72,11 @@ text{font-family:%(font)s}
 
 def svg(w, h, body, th, extra_defs=''):
     g = THEMES[th]['g']
+    # Phone art (400 wide) declares a 232px intrinsic width: it scales up crisply to the column,
+    # and in-app webviews that ignore width="100%" still fit it on a 320px screen.
+    iw, ih = (232, round(h * 232 / w)) if w == 400 else (w, h)
     return (f'<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" '
-            f'width="{w}" height="{h}" viewBox="0 0 {w} {h}">'
+            f'width="{iw}" height="{ih}" viewBox="0 0 {w} {h}">'
             f'<defs><linearGradient id="g" x1="0" x2="1" y1="0" y2="0">'
             f'<stop offset="0" stop-color="{g[0]}"/><stop offset=".5" stop-color="{g[1]}"/>'
             f'<stop offset="1" stop-color="{g[2]}"/></linearGradient>{extra_defs}</defs>'
@@ -387,8 +390,11 @@ for key, url, eb, title, line, cta in BUILT:
 def pic(name, alt):
     a = esc(alt)
     return (f'<picture>'
-            f'<source media="(max-width: 768px) and (prefers-color-scheme: dark)" srcset="{A}{name}-phone-dark.svg">'
-            f'<source media="(max-width: 768px)" srcset="{A}{name}-phone-light.svg">'
+            # No space after the colon in the phone query: GitHub's themed-picture rewrites any source
+            # whose media holds "prefers-color-scheme: dark" with a space, which would serve the
+            # phone art on desktop too (found in PR #1).
+            f'<source media="(max-width: 600px) and (prefers-color-scheme:dark)" srcset="{A}{name}-phone-dark.svg">'
+            f'<source media="(max-width: 600px)" srcset="{A}{name}-phone-light.svg">'
             f'<source media="(prefers-color-scheme: dark)" srcset="{A}{name}-dark.svg">'
             f'<img src="{A}{name}-light.svg" width="100%" alt="{a}"></picture>')
 
@@ -407,6 +413,7 @@ parts.append('<p align="center">' + link('https://chat.miguelclavel.com/' + U, b
 parts.append('<p align="center"><a href="https://chat.miguelclavel.com/' + U + '">chat.miguelclavel.com</a> &nbsp;·&nbsp; '
              '<a href="https://www.linkedin.com/in/miguelclavel/">LinkedIn</a> &nbsp;·&nbsp; '
              '<a href="https://miguelclavel.com/assets/Miguel-Clavel-Senior-Product-Designer-Resume-2026.pdf">Resume (PDF)</a> &nbsp;·&nbsp; '
+             '<a href="https://miguelclavel.github.io/">Live demos</a> &nbsp;·&nbsp; '
              '<a href="mailto:hello@miguelclavel.com">hello@miguelclavel.com</a></p>')
 parts.append(pic('stats', '40M+ people a year use the products I design. 23 form fields became 19 tap-answered questions. '
                  'Site audit score from 66 to 88 after the insurance hub rebuild. 40% less time on research synthesis and prototyping.'))

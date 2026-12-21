@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="400" height="84" viewBox="0 0 400 84"><defs><linearGradient id="g" x1="0" x2="1" y1="0" y2="0"><stop offset="0" stop-color="#1F5FD1"/><stop offset=".5" stop-color="#1A8BC4"/><stop offset="1" stop-color="#2BB673"/></linearGradient></defs><style>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="232" height="49" viewBox="0 0 400 84"><defs><linearGradient id="g" x1="0" x2="1" y1="0" y2="0"><stop offset="0" stop-color="#1F5FD1"/><stop offset=".5" stop-color="#1A8BC4"/><stop offset="1" stop-color="#2BB673"/></linearGradient></defs><style>
 text{font-family:-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Inter, Roboto, 'Helvetica Neue', Arial, sans-serif}
 .fade{opacity:0;animation:up .7s cubic-bezier(.2,.7,.2,1) forwards}
 .on{opacity:0;animation:on .28s ease-out forwards}
