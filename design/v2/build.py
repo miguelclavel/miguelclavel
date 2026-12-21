@@ -433,7 +433,7 @@ parts.append('[Find any of my 28 skills by job](https://github.com/miguelclavel/
              'They install in Claude Code in two commands:\n\n```\n/plugin marketplace add miguelclavel/claude-skills-for-designers\n'
              '/plugin install claude-skills-for-designers@miguelclavel\n```')
 parts.append(pic('h-exp', 'Experience. Ten years in design.'))
-parts.append(pic('exp', 'Experience. ' + ' '.join(f'{w}, {o}, {r}.' for w, o, r in EXP)))
+parts.append(pic('exp', 'Experience. ' + ' '.join(f'{w}, {o}, {r.rstrip(".")}.' for w, o, r in EXP)))
 parts.append('---\n\n<sub>More in the <a href="https://github.com/miguelclavel/miguelclavel/wiki">wiki</a>: every case study, '
              'how I work with AI, and the interaction prompts. Work is shown for portfolio purposes and was produced during my '
              'employment with the companies named. Confidential material has been omitted or altered.</sub>')
