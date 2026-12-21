@@ -1,4 +1,4 @@
-# Start here — human and AI contributors
+# Start here: human and AI contributors
 
 1. Read [the directory](README.md) and select the canonical project.
 2. Read its README, AGENTS.md, CLAUDE.md and current handoff if present. Inspect package scripts, recent commits, open PRs and deployment configuration.
