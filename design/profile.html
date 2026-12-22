@@ -213,7 +213,7 @@ const kits = [
   ['kit-6', 'bubble', '#2BB673', 'Portfolio chat starter', 'A portfolio people can talk to, in one file. Try the demo.'],
 ];
 const secs = [
-  ['h-work', 'Selected work.', 'Six of my twelve case studies.'],
+  ['h-work', 'Selected work.', 'Six of my eleven case studies.'],
   ['h-built', 'Built with Claude Code.', 'From idea to live.'],
   ['h-ai', 'Designing with AI.', 'Free kits, skills and prompts.'],
   ['h-copy', 'Things you can copy.', 'Prompt included.'],
@@ -244,7 +244,7 @@ function block(theme) {
     <div class="txt"><p class="eyebrow">chat.miguelclavel.com</p><h3>A portfolio you can talk to.</h3><p class="line">Answers I wrote myself, never guessed. It matches 2,389 of 2,391 test questions.</p><p class="more">Try it ›</p></div>
     <div class="pic zoom-s"><img src="src/chat-${t}.jpg" alt=""></div></article></div>`;
   h += `<div data-shot="built-site" data-motion class="half built"><article class="tile">
-    <div class="txt"><p class="eyebrow">miguelclavel.com</p><h3>Twelve case studies, one long scroll.</h3><p class="line">Rebuilt side by side with Claude, with every interaction written up.</p><p class="more">Visit the site ›</p></div>
+    <div class="txt"><p class="eyebrow">miguelclavel.com</p><h3>Eleven case studies, one long scroll.</h3><p class="line">Rebuilt side by side with Claude, with every interaction written up.</p><p class="more">Visit the site ›</p></div>
     <div class="pic zoom"><img src="src/site-${t}.jpg" alt=""></div></article></div>`;
   for (const [id, ic, col, title, line] of kits) h += `<div data-shot="${id}" data-motion class="third kit"><article class="tile">
     <svg class="icon" viewBox="0 0 30 30" fill="none" stroke="${col}" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">${icons[ic]}</svg>
