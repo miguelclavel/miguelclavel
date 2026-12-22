@@ -31,7 +31,6 @@ more = [
     ('arena-rebrand-cms', 'Arena Rebrand and CMS Migration', 'a live arena site kept accurate through a full rebrand and CMS migration'),
     ('blu-products-launch-system', 'BLU Products Launch System', 'more than 20 phone launches, every channel running off one set of parts'),
     ('601-miami-website', '601 Miami Website', 'hospitality UX for a restaurant and private events venue'),
-    ('medical-training-membership-journey', 'Medical Training Membership Journey', 'a training catalog turned into a clear membership decision'),
 ]
 kits = [
     ('kit-1', 'ai-ux-patterns', 'AI UX patterns: seven patterns for AI people can trust, each with a live demo.'),
@@ -56,7 +55,7 @@ L.append('<p align="center"><a href="https://www.linkedin.com/in/miguelclavel/">
 L.append('')
 L.append(pic('stats', '40M+ people a year use the products I design. 23 form fields became 19 tap-answered questions. Site audit score from 66 to 88 after the insurance hub rebuild. 40% less time on research synthesis and prototyping.', width='100%'))
 L.append('')
-L.append(pic('h-work', 'Selected work. Six of my twelve case studies.', width='100%'))
+L.append(pic('h-work', 'Selected work. Six of my eleven case studies.', width='100%'))
 L.append('')
 L.append('<p>' + ''.join(link(f'https://miguelclavel.com/work/{slug}' + U, pic(n, alt, width='50%')) for n, slug, alt in work) + '</p>')
 L.append('')
@@ -68,7 +67,7 @@ L.append('')
 L.append(pic('h-built', 'Built with Claude Code. Designed, coded and shipped by me.', width='100%'))
 L.append('')
 L.append('<p>' + link('https://chat.miguelclavel.com/' + U, pic('built-chat', 'chat.miguelclavel.com. A portfolio you can talk to. Answers I wrote myself, never guessed. It matches 2,389 of 2,391 test questions. Try it.', width='50%'))
-         + link('https://miguelclavel.com/' + U, pic('built-site', 'miguelclavel.com. Twelve case studies, one long scroll, rebuilt side by side with Claude. Visit the site.', width='50%')) + '</p>')
+         + link('https://miguelclavel.com/' + U, pic('built-site', 'miguelclavel.com. Eleven case studies, one long scroll, rebuilt side by side with Claude. Visit the site.', width='50%')) + '</p>')
 L.append('')
 L.append('How they were built: [chat-portfolio](https://github.com/miguelclavel/chat-portfolio) and its [build log](https://github.com/miguelclavel/chat-portfolio/blob/main/BUILD-LOG.md) · [what broke at launch on miguelclavel.com](https://github.com/miguelclavel/miguelclavel.com)')
 L.append('')
